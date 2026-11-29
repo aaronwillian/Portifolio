@@ -22,7 +22,7 @@ export default function SkillsSection() {
         {categories.map((category, i) => (
           <AnimatedSection key={category.name} delay={i * 0.03}>
             <div className="grid gap-2 border-b border-rule py-5 sm:grid-cols-3 sm:gap-8">
-              <dt className="font-serif text-lg italic text-ink-soft">{category.name}</dt>
+              <dt className="font-display text-lg text-ink-soft">{category.name}</dt>
               <dd className="leading-relaxed sm:col-span-2">
                 {category.skills.join(", ")}.
               </dd>

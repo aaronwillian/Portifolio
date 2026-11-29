@@ -10,8 +10,8 @@ interface SectionProps {
 }
 
 /**
- * Seção no estilo de revista: fio no topo, rubrica numerada à esquerda
- * e conteúdo alinhado numa grade de 12 colunas.
+ * Seção: fio no topo com rubrica numerada, título grande ocupando a largura
+ * e conteúdo em largura total logo abaixo.
  */
 export default function Section({
   id,
@@ -23,33 +23,28 @@ export default function Section({
 }: SectionProps) {
   return (
     <section id={id} aria-labelledby={`${id}-title`} className="page py-20 md:py-28">
-      <div className="border-t border-ink pt-6">
-        <div className="grid gap-y-10 md:grid-cols-12 md:gap-x-8">
-          <AnimatedSection className="md:col-span-4 lg:col-span-3">
-            <p className="kicker">
-              <span className="text-accent">{index}</span>
-              <span className="mx-2">—</span>
-              {label}
-            </p>
-          </AnimatedSection>
-
-          <div className="md:col-span-8 lg:col-span-9">
-            <AnimatedSection>
-              <h2
-                id={`${id}-title`}
-                className="max-w-3xl text-[2.25rem] font-normal leading-[1.08] tracking-[-0.02em] sm:text-5xl"
-              >
-                {title}
-              </h2>
-              {intro && (
-                <p className="mt-5 max-w-prose text-lg leading-relaxed text-ink-soft">
-                  {intro}
-                </p>
-              )}
-            </AnimatedSection>
-            <div className="mt-14">{children}</div>
+      <div className="border-t border-rule pt-5">
+        <AnimatedSection>
+          <p className="kicker">
+            <span className="text-accent">{index}</span>
+            <span className="mx-2">/</span>
+            {label}
+          </p>
+          <div className="mt-10 grid gap-6 lg:grid-cols-12 lg:items-end lg:gap-12">
+            <h2
+              id={`${id}-title`}
+              className="text-[clamp(2.25rem,5vw,4.25rem)] font-semibold leading-[1.02] tracking-[-0.035em] lg:col-span-8"
+            >
+              {title}
+            </h2>
+            {intro && (
+              <p className="max-w-prose text-lg leading-relaxed text-ink-soft lg:col-span-4">
+                {intro}
+              </p>
+            )}
           </div>
-        </div>
+        </AnimatedSection>
+        <div className="mt-14 md:mt-20">{children}</div>
       </div>
     </section>
   );

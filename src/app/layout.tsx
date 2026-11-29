@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, IBM_Plex_Sans, IBM_Plex_Mono } from "next/font/google";
+import { Bricolage_Grotesque, IBM_Plex_Sans, IBM_Plex_Mono } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import Header from "@/components/layout/Header";
 import { LanguageProvider } from "@/context/LanguageContext";
@@ -8,11 +8,10 @@ import { personalInfo } from "@/data/personal";
 import { SITE_URL } from "@/lib/constants";
 import "./globals.css";
 
-const serif = Fraunces({
+const display = Bricolage_Grotesque({
   subsets: ["latin"],
   display: "swap",
-  variable: "--font-serif",
-  axes: ["opsz", "SOFT"],
+  variable: "--font-display",
 });
 
 const sans = IBM_Plex_Sans({
@@ -95,7 +94,7 @@ export default function RootLayout({
     <html
       lang="pt-BR"
       suppressHydrationWarning
-      className={`${serif.variable} ${sans.variable} ${mono.variable}`}
+      className={`${display.variable} ${sans.variable} ${mono.variable}`}
     >
       <head>
         <script

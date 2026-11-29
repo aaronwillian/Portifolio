@@ -31,16 +31,17 @@ export default function HeroSection() {
       </AnimatedSection>
 
       <AnimatedSection delay={0.05}>
-        <h1 className="mt-10 text-[clamp(3.5rem,13vw,10.5rem)] font-light leading-[0.88] tracking-[-0.03em]">
+        <h1 className="mt-10 text-[clamp(3.75rem,12.5vw,12rem)] font-bold leading-[0.85] tracking-[-0.055em]">
           {firstName}
           <br />
-          <span className="italic text-accent">{rest.join(" ")}</span>
+          {rest.join(" ")}
+          <span className="text-accent">.</span>
         </h1>
       </AnimatedSection>
 
-      <div className="mt-14 grid gap-12 md:grid-cols-12 md:gap-8">
-        <AnimatedSection className="md:col-span-7 lg:col-span-6" delay={0.1}>
-          <p className="font-serif text-2xl leading-snug tracking-tight sm:text-[1.75rem]">
+      <div className="mt-14 grid gap-12 md:mt-20 md:grid-cols-12 md:items-end md:gap-12">
+        <AnimatedSection className="md:col-span-7 lg:col-span-7" delay={0.1}>
+          <p className="font-display text-2xl font-medium leading-snug tracking-tight sm:text-[2rem]">
             {info.title}.{" "}
             <span className="text-ink-soft">{info.subtitle}.</span>
           </p>
@@ -65,19 +66,19 @@ export default function HeroSection() {
           </ul>
         </AnimatedSection>
 
-        <AnimatedSection className="md:col-span-4 md:col-start-9 lg:col-span-3 lg:col-start-10" delay={0.15}>
+        <AnimatedSection className="md:col-span-5 lg:col-span-4 lg:col-start-9" delay={0.15}>
           <figure>
-            <div className="relative aspect-[4/5] w-full max-w-[280px] overflow-hidden bg-paper-deep">
+            <div className="relative aspect-[4/5] w-full max-w-[360px] overflow-hidden bg-paper-deep md:ml-auto">
               <Image
                 src="/profile.jpeg"
                 alt={info.name}
                 fill
-                className="object-cover object-top grayscale-[35%] sepia-[12%]"
-                sizes="(max-width: 768px) 280px, 25vw"
+                className="object-cover object-top grayscale transition duration-500 hover:grayscale-0"
+                sizes="(max-width: 768px) 360px, 30vw"
                 priority
               />
             </div>
-            <figcaption className="mt-3 font-mono text-[0.7rem] uppercase tracking-[0.14em] text-ink-faint">
+            <figcaption className="mt-3 font-mono md:text-right text-[0.7rem] uppercase tracking-[0.14em] text-ink-faint">
               {info.name}, {new Date().getFullYear()}
             </figcaption>
           </figure>

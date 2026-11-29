@@ -25,7 +25,7 @@ export default function ArchitectureSection() {
               <p className="font-mono text-xs text-accent">
                 {String(i + 1).padStart(2, "0")}
               </p>
-              <h3 className="mt-2 text-xl font-normal tracking-tight">{item.title}</h3>
+              <h3 className="mt-2 text-xl font-semibold tracking-tight">{item.title}</h3>
               <p className="mt-3 leading-relaxed text-ink-soft">{item.description}</p>
               <p className="mt-4 font-mono text-xs leading-relaxed text-ink-faint">
                 {item.details.join(" · ")}

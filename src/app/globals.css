@@ -3,25 +3,25 @@
 @tailwind utilities;
 
 @layer base {
-  /* Papel e tinta: uma única cor de destaque, sem gradientes */
+  /* Neutros frios e uma única cor de destaque */
   :root {
-    --paper: 244 240 232;
-    --paper-deep: 235 230 219;
-    --ink: 28 25 21;
-    --ink-soft: 74 68 60;
-    --ink-faint: 128 120 108;
-    --rule: 212 204 190;
-    --accent: 168 61 31;
+    --paper: 250 250 248;
+    --paper-deep: 240 240 237;
+    --ink: 17 17 17;
+    --ink-soft: 72 72 70;
+    --ink-faint: 128 128 124;
+    --rule: 225 225 220;
+    --accent: 232 72 28;
   }
 
   .dark {
-    --paper: 22 21 19;
-    --paper-deep: 30 28 25;
-    --ink: 236 231 222;
-    --ink-soft: 190 183 171;
-    --ink-faint: 138 131 120;
-    --rule: 56 52 46;
-    --accent: 226 122 84;
+    --paper: 14 14 14;
+    --paper-deep: 24 24 23;
+    --ink: 240 240 236;
+    --ink-soft: 180 180 175;
+    --ink-faint: 125 125 120;
+    --rule: 44 44 42;
+    --accent: 255 106 61;
   }
 
   html {
@@ -54,8 +54,7 @@
   h1,
   h2,
   h3 {
-    @apply font-serif;
-    font-optical-sizing: auto;
+    @apply font-display;
     text-wrap: balance;
   }
 
@@ -66,14 +65,14 @@
 
 @layer components {
   .page {
-    @apply mx-auto w-full max-w-page px-5 sm:px-8;
+    @apply mx-auto w-full max-w-page px-5 sm:px-8 lg:px-12;
   }
 
   .kicker {
     @apply font-mono text-kicker uppercase text-ink-faint;
   }
 
-  /* Link sublinhado à moda editorial */
+  /* Link sublinhado discreto */
   .link {
     @apply underline decoration-rule decoration-1 underline-offset-[0.22em] transition-colors hover:text-accent hover:decoration-accent;
   }

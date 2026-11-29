@@ -28,7 +28,7 @@ export default function ContactSection() {
       <AnimatedSection>
         <a
           href={`mailto:${info.email}`}
-          className="focus-ring inline-block break-all font-serif text-[clamp(1.6rem,4.5vw,3.25rem)] leading-tight tracking-tight underline decoration-accent decoration-2 underline-offset-[0.18em] transition-colors hover:text-accent"
+          className="focus-ring inline-block break-all font-display text-[clamp(1.6rem,4.5vw,3.25rem)] leading-tight tracking-tight underline decoration-accent decoration-2 underline-offset-[0.18em] transition-colors hover:text-accent"
         >
           {info.email}
         </a>

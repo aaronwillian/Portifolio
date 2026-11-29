@@ -45,7 +45,7 @@ export default function Header() {
       >
         <Link
           href="/"
-          className="focus-ring font-serif text-xl tracking-tight transition-colors hover:text-accent"
+          className="focus-ring font-display text-lg font-semibold tracking-tight transition-colors hover:text-accent"
         >
           {personalInfo[language].name}
         </Link>

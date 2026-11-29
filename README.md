@@ -2,7 +2,7 @@
 
 Site pessoal com meus projetos, experiência e formação, em português e inglês.
 
-O visual segue uma linha editorial: tipografia serifada (Fraunces) para títulos, IBM Plex para texto, paleta de papel e tinta com uma única cor de destaque, e seções numeradas como numa revista. Tem tema claro e escuro.
+O visual é limpo e moderno: tipografia Bricolage Grotesque nos títulos, IBM Plex no texto, fundo neutro com uma única cor de destaque e seções numeradas em largura total. Tem tema claro e escuro.
 
 ## Tecnologias
 

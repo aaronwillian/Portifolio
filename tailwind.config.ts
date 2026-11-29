@@ -18,7 +18,7 @@ module.exports = {
         accent: "rgb(var(--accent) / <alpha-value>)",
       },
       fontFamily: {
-        serif: ["var(--font-serif)", "Georgia", "serif"],
+        display: ["var(--font-display)", "system-ui", "sans-serif"],
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
         mono: ["var(--font-mono)", "Consolas", "monospace"],
       },
@@ -26,8 +26,8 @@ module.exports = {
         kicker: ["0.75rem", { lineHeight: "1.4", letterSpacing: "0.14em" }],
       },
       maxWidth: {
-        page: "72rem",
-        prose: "38rem",
+        page: "88rem",
+        prose: "42rem",
       },
     },
   },

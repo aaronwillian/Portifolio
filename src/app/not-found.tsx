@@ -6,8 +6,8 @@ export default function NotFound() {
       <p className="kicker">
         <span className="text-accent">404</span> — Página não encontrada
       </p>
-      <h1 className="mt-6 max-w-3xl text-5xl font-light leading-[1.05] tracking-[-0.03em] sm:text-7xl">
-        Esta página <span className="italic">não existe</span> ou mudou de lugar.
+      <h1 className="mt-6 max-w-3xl text-5xl font-semibold leading-[1.05] tracking-[-0.03em] sm:text-7xl">
+        Esta página <span className="text-accent">não existe</span> ou mudou de lugar.
       </h1>
       <ul className="mt-10 flex gap-8" role="list">
         <li>

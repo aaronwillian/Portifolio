@@ -37,10 +37,10 @@ export default function ProjectDetail({ slug }: { slug: string }) {
           {String(Math.max(index, 0) + 1).padStart(2, "0")}
         </p>
         <div className="md:col-span-11">
-          <h1 className="max-w-4xl text-[clamp(2.5rem,7vw,5.5rem)] font-light leading-[1.02] tracking-[-0.02em]">
+          <h1 className="max-w-4xl text-[clamp(2.5rem,7vw,5.5rem)] font-semibold leading-[1.02] tracking-[-0.02em]">
             {project.title}
           </h1>
-          <p className="mt-8 max-w-2xl font-serif text-xl leading-snug text-ink-soft sm:text-2xl">
+          <p className="mt-8 max-w-2xl font-display text-xl leading-snug text-ink-soft sm:text-2xl">
             {project.fullDescription}
           </p>
           {(project.repositoryUrl || project.demoUrl) && (
@@ -80,7 +80,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
               <dl className="space-y-3">
                 {project.highlights.map((h) => (
                   <div key={h.label}>
-                    <dt className="font-serif italic text-ink-soft">{h.label}</dt>
+                    <dt className="font-display text-ink-soft">{h.label}</dt>
                     <dd>{h.description}</dd>
                   </div>
                 ))}
@@ -92,14 +92,14 @@ export default function ProjectDetail({ slug }: { slug: string }) {
         <div className="space-y-14 md:col-span-8 lg:col-span-8 lg:col-start-5">
           {blocks.map((b) => (
             <section key={b.title}>
-              <h2 className="text-2xl font-normal tracking-tight">{b.title}</h2>
+              <h2 className="text-2xl font-semibold tracking-tight">{b.title}</h2>
               <p className="mt-4 max-w-prose leading-relaxed text-ink-soft">{b.body}</p>
             </section>
           ))}
 
           {lists.map((l) => (
             <section key={l.title}>
-              <h2 className="text-2xl font-normal tracking-tight">{l.title}</h2>
+              <h2 className="text-2xl font-semibold tracking-tight">{l.title}</h2>
               <ol className="mt-5 max-w-prose space-y-4" role="list">
                 {l.items.map((item, i) => (
                   <li key={item} className="grid grid-cols-[2rem_1fr] leading-relaxed">
@@ -115,7 +115,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
 
           <section className="border-l-2 border-accent pl-6">
             <h2 className="kicker mb-4 font-mono">{pt ? "Resultados" : "Results"}</h2>
-            <ul className="space-y-3 font-serif text-xl leading-snug" role="list">
+            <ul className="space-y-3 font-display text-xl leading-snug" role="list">
               {project.results.map((r) => (
                 <li key={r}>{r}</li>
               ))}

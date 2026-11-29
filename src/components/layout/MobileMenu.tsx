@@ -38,7 +38,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                 href={item.href}
                 onClick={onClose}
                 tabIndex={isOpen ? 0 : -1}
-                className="focus-ring flex items-baseline gap-4 py-4 font-serif text-3xl tracking-tight transition-colors hover:text-accent"
+                className="focus-ring flex items-baseline gap-4 py-4 font-display text-3xl tracking-tight transition-colors hover:text-accent"
               >
                 <span className="font-mono text-xs text-ink-faint">
                   {String(i).padStart(2, "0")}

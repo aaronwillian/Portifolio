@@ -19,10 +19,10 @@ export default function TimelineItem({ experience, language }: TimelineItemProps
       </div>
 
       <div className="md:col-span-9">
-        <h3 className="text-2xl font-normal leading-tight tracking-tight sm:text-[1.75rem]">
+        <h3 className="text-2xl font-semibold leading-tight tracking-tight sm:text-[1.75rem]">
           {experience.role}
           <span className="text-ink-faint">, </span>
-          <span className="italic">{experience.company}</span>
+          <span>{experience.company}</span>
         </h3>
 
         <p className="mt-4 max-w-prose leading-relaxed text-ink-soft">
@@ -41,7 +41,7 @@ export default function TimelineItem({ experience, language }: TimelineItemProps
         {experience.results.length > 0 && (
           <div className="mt-6 max-w-prose border-l-2 border-accent pl-5">
             <p className="kicker mb-2">{pt ? "Resultados" : "Results"}</p>
-            <ul className="space-y-1.5 font-serif text-lg leading-snug" role="list">
+            <ul className="space-y-1.5 font-display text-lg leading-snug" role="list">
               {experience.results.map((result) => (
                 <li key={result}>{result}</li>
               ))}

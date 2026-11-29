@@ -27,15 +27,17 @@ export default function AboutSection() {
       title={pt ? "Transformo rotina operacional em código que roda sozinho." : "I turn operational routine into code that runs on its own."}
     >
       <AnimatedSection>
-        <div className="max-w-prose space-y-5">
-          <p className="text-lg leading-relaxed first-letter:float-left first-letter:mr-3 first-letter:mt-1 first-letter:font-serif first-letter:text-[4.2rem] first-letter:leading-[0.8] first-letter:text-accent">
+        <div className="grid gap-8 lg:grid-cols-12 lg:gap-12">
+          <p className="font-display text-2xl font-medium leading-snug tracking-tight lg:col-span-7 lg:text-[1.75rem]">
             {lead}
           </p>
-          {paragraphs.map((p) => (
-            <p key={p} className="leading-relaxed text-ink-soft">
-              {p}
-            </p>
-          ))}
+          <div className="space-y-5 lg:col-span-5">
+            {paragraphs.map((p) => (
+              <p key={p} className="leading-relaxed text-ink-soft">
+                {p}
+              </p>
+            ))}
+          </div>
         </div>
       </AnimatedSection>
 

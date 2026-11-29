@@ -17,7 +17,7 @@ export default function ProjectCard({ project, index, language }: ProjectCardPro
       </p>
 
       <div className="md:col-span-7">
-        <h3 className="text-[1.75rem] font-normal leading-[1.1] tracking-tight sm:text-[2rem]">
+        <h3 className="text-[1.75rem] font-semibold leading-[1.05] tracking-[-0.03em] sm:text-[2.25rem]">
           <Link
             href={`/projetos/${project.slug}`}
             className="focus-ring transition-colors after:absolute after:inset-0 group-hover:text-accent"
@@ -25,7 +25,7 @@ export default function ProjectCard({ project, index, language }: ProjectCardPro
             {project.title}
           </Link>
         </h3>
-        <p className="mt-3 max-w-prose leading-relaxed text-ink-soft">
+        <p className="mt-3 max-w-2xl leading-relaxed text-ink-soft">
           {project.shortDescription}
         </p>
       </div>

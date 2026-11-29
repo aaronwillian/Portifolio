@@ -12,7 +12,7 @@ function Row({ item }: { item: Education }) {
     <div className="grid gap-2 border-b border-rule py-6 md:grid-cols-12 md:gap-8">
       <p className="font-mono text-sm text-ink-soft md:col-span-3">{item.period}</p>
       <div className="md:col-span-9">
-        <h3 className="text-2xl font-normal leading-tight tracking-tight">
+        <h3 className="text-2xl font-semibold leading-tight tracking-tight">
           {item.url ? (
             <a href={item.url} target="_blank" rel="noopener noreferrer" className="focus-ring link">
               {item.course}
@@ -21,7 +21,7 @@ function Row({ item }: { item: Education }) {
             item.course
           )}
         </h3>
-        <p className="mt-1 italic text-ink-soft">{item.institution}</p>
+        <p className="mt-1 text-ink-soft">{item.institution}</p>
         {item.description && (
           <p className="mt-3 max-w-prose leading-relaxed text-ink-soft">{item.description}</p>
         )}
