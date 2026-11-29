@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Papel e tinta: uma única cor de destaque, sem gradientes */
+  :root {
+    --paper: 244 240 232;
+    --paper-deep: 235 230 219;
+    --ink: 28 25 21;
+    --ink-soft: 74 68 60;
+    --ink-faint: 128 120 108;
+    --rule: 212 204 190;
+    --accent: 168 61 31;
+  }
+
+  .dark {
+    --paper: 22 21 19;
+    --paper-deep: 30 28 25;
+    --ink: 236 231 222;
+    --ink-soft: 190 183 171;
+    --ink-faint: 138 131 120;
+    --rule: 56 52 46;
+    --accent: 226 122 84;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-feature-settings: "kern", "liga";
+    line-height: 1.65;
+  }
+
+  ::selection {
+    @apply bg-accent/20 text-ink;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-serif;
+    font-optical-sizing: auto;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@layer components {
+  .page {
+    @apply mx-auto w-full max-w-page px-5 sm:px-8;
+  }
+
+  .kicker {
+    @apply font-mono text-kicker uppercase text-ink-faint;
+  }
+
+  /* Link sublinhado à moda editorial */
+  .link {
+    @apply underline decoration-rule decoration-1 underline-offset-[0.22em] transition-colors hover:text-accent hover:decoration-accent;
+  }
+
+  .focus-ring {
+    @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent;
+  }
+}
